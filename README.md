@@ -1,9 +1,18 @@
-# 📋 Task Management API
+# 🚀 Task Management API
 
-A **production-ready RESTful API** built with **.NET 9** and **Clean Architecture** principles.  
-Designed as a portfolio-grade project showcasing professional backend engineering — SOLID principles, layered design, JWT auth, EF Core, and Docker.
+Production-ready RESTful API built with .NET 9, designed to demonstrate enterprise-level backend engineering practices.
 
+This project showcases Clean Architecture, JWT authentication, scalable design, and modern DevOps practices using Docker.
 ---
+
+## ⚡ Key Highlights
+
+- Clean Architecture (Domain-driven, layered design)
+- JWT Authentication with secure password hashing (BCrypt)
+- Scalable RESTful API design
+- Dockerized environment (one-command startup)
+- Structured logging with Serilog
+- Production-grade error handling (RFC 7807)
 
 ## ✨ Features
 
