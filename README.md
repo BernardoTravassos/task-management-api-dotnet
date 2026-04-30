@@ -154,7 +154,7 @@ TaskManagementAPI/
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/task-management-api.git
+git clone https://github.com/BernardoTravassos/task-management-api-dotnet.git
 cd task-management-api
 
 # Start everything (API + PostgreSQL)
